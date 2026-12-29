@@ -21,6 +21,6 @@ Third-party skill listings
 
 把变更记录整理成客户版版本发布说明的写作技能，含发布说明格式指南与 3P 更新、newsletter、FAQ 模板
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p40)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p56)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p40/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p56/releases/latest/download/skill.zip)
