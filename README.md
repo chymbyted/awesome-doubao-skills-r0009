@@ -27,8 +27,8 @@ Third-party skill listings
 
 ## weekly-report
 
-Write weekly project reports and team status updates from meeting notes and task lists for department leads.
+Weekly report skill with reporting guidelines and examples for turning meeting notes and task lists into team weekly reports
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p101)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p115)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p101/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p115/releases/latest/download/skill.zip)
