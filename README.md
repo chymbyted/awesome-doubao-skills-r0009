@@ -35,8 +35,8 @@ Weekly report skill with reporting guidelines and examples for turning meeting n
 
 ## docx
 
-Create, read, and edit Word (.docx) documents with proper styles, tables, headings and page layout.
+Create, read, and edit Word (.docx) documents with proper styles, headings, tables and page layout — usable for reports, letters, forms and registration sheets.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p132)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p147)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p132/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p147/releases/latest/download/skill.zip)
