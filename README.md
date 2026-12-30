@@ -29,6 +29,6 @@ Third-party skill listings
 
 Write weekly project reports and team status updates from meeting notes and task lists for department leads.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p81)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p101)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p81/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p101/releases/latest/download/skill.zip)
