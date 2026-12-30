@@ -40,3 +40,11 @@ Create, read, and edit Word (.docx) documents with proper styles, headings, tabl
 [Skill 仓库](https://github.com/chymbyted/skill-r0009-p147)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0009-p147/releases/latest/download/skill.zip)
+
+## feedback-digest
+
+Turn exported customer feedback into a house-style HTML digest with a table of contents and topic sections.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p155)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p155/releases/latest/download/skill.zip)
