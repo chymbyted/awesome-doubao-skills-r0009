@@ -43,8 +43,8 @@ Create, read, and edit Word (.docx) documents with proper styles, headings, tabl
 
 ## feedback-digest
 
-Turn exported customer feedback into a house-style HTML digest with a table of contents and topic sections.
+feedback-digest: turn exported customer feedback into a house-style HTML digest with a table of contents and topic sections.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p155)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p168)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p155/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p168/releases/latest/download/skill.zip)
