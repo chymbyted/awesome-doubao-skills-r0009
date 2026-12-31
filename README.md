@@ -48,3 +48,11 @@ Turn exported customer feedback into a house-style HTML digest with a table of c
 [Skill 仓库](https://github.com/chymbyted/skill-r0009-p186)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0009-p186/releases/latest/download/skill.zip)
+
+## using-git-worktrees
+
+Create an isolated git worktree for a feature branch, with directory selection and safety checks
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p214)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p214/releases/latest/download/skill.zip)
