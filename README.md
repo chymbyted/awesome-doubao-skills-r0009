@@ -67,7 +67,7 @@ Create an isolated git worktree for a feature branch, with directory selection a
 
 ## receipt-archive-kit
 
-报销票据归档技能：按票据分类口径建立归档明细，并生成带金额合计的报销归档清单.md
+报销票据归档整理：整理报销目录里的票据清单、电子发票与审批材料，按票据分类口径归类并生成报销归档清单.md（含金额合计与票据票面逐项对应）；只读归档，不改动原始材料。
 
 [Skill 仓库](https://github.com/chymbyted/skill-r0009-p276)
 
