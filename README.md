@@ -59,8 +59,8 @@ Create an isolated git worktree for a feature branch, with directory selection a
 
 ## resume-screen-kit
 
-简历初筛技能：按招聘要求逐项核对候选人申请，核验学历证书编号并生成逐人结论与初筛汇总
+简历初筛技能：按使用单位的招聘要求逐项核对候选人申请材料，随包提供学历证书编号校验位核验脚本，并生成逐人结论与初筛汇总。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p252)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p264)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p252/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p264/releases/latest/download/skill.zip)
