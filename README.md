@@ -64,3 +64,11 @@ Create an isolated git worktree for a feature branch, with directory selection a
 [Skill 仓库](https://github.com/chymbyted/skill-r0009-p264)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0009-p264/releases/latest/download/skill.zip)
+
+## receipt-archive-kit
+
+报销票据归档技能：按票据分类口径建立归档明细，并生成带金额合计的报销归档清单.md
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p276)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p276/releases/latest/download/skill.zip)
