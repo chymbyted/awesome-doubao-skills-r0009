@@ -75,8 +75,8 @@ Create an isolated git worktree for a feature branch, with directory selection a
 
 ## xlsx
 
-Create, read, edit, and analyze Excel spreadsheets (.xlsx, .xlsm, .csv): formulas, formatting, recalculating and cleaning tabular data.
+创建 / 读取 / 编辑分析 Excel 表格
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0009-p334)
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p349)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0009-p334/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p349/releases/latest/download/skill.zip)
