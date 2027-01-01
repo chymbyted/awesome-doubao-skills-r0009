@@ -72,3 +72,11 @@ Create an isolated git worktree for a feature branch, with directory selection a
 [Skill 仓库](https://github.com/chymbyted/skill-r0009-p276)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0009-p276/releases/latest/download/skill.zip)
+
+## xlsx
+
+Create, read, edit, and analyze Excel spreadsheets (.xlsx, .xlsm, .csv): formulas, formatting, recalculating and cleaning tabular data.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0009-p334)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0009-p334/releases/latest/download/skill.zip)
